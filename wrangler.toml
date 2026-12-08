@@ -1,0 +1,4 @@
+name = "ngon69-tx-taixiu"
+main = "worker-taixiu.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
